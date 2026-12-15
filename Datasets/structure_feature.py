@@ -2,7 +2,6 @@ import gc
 import math
 import os
 import sys
-
 import numpy as np
 import torch
 import torch.nn.functional as F
@@ -10,7 +9,6 @@ from Bio import PDB
 from Bio.SeqUtils import seq1
 from torch_geometric.data import Data
 from tqdm.auto import tqdm
-
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from utils.data_loader import (
     load_pkl,
